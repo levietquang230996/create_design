@@ -1,0 +1,23 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "hover_application.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/levietquang230996/create_design.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/levietquang230996/create_design/issues"
+  },
+  "homepage": "https://github.com/levietquang230996/create_design#readme",
+  "dependencies": {
+    "puppeteer": "^24.31.0"
+  }
+}
