@@ -1,0 +1,357 @@
+/* EVNSPC App Screen 2 - 2064x2752px */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 0;
+}
+
+/* Main phone screen container - exact size 2064x2752 */
+.phone-screen {
+    width: 2064px;
+    height: 2752px;
+    background-color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Header */
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 50px;
+    background-color: #ffffff;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-icon svg {
+    width: 100px;
+    height: 100px;
+}
+
+.logo-text {
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 72px;
+    font-weight: 900;
+}
+
+.logo-text .evn {
+    color: #1a5fb4;
+}
+
+.logo-text .spc {
+    color: #2aa1a8;
+}
+
+.logout-icon {
+    cursor: pointer;
+}
+
+.logout-icon svg {
+    width: 80px;
+    height: 80px;
+}
+
+/* Banner */
+.banner {
+    width: 100%;
+    height: 900px;
+    overflow: hidden;
+}
+
+.banner-image {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background: linear-gradient(180deg, 
+        #d4dce8 0%, 
+        #c8d4e3 20%, 
+        #b8c8db 40%, 
+        #a8c0d8 60%, 
+        #98b8d5 80%, 
+        #88b0d2 100%
+    );
+}
+
+/* Sky gradient */
+.sky {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 45%;
+    background: linear-gradient(180deg,
+        #e8ecf2 0%,
+        #dce4ed 50%,
+        #d0dce8 100%
+    );
+}
+
+/* Sea */
+.sea {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 55%;
+    background: linear-gradient(180deg,
+        #a8d4e6 0%,
+        #8cc8dc 20%,
+        #78c0d8 40%,
+        #68b8d4 60%,
+        #58b0d0 80%,
+        #48a8cc 100%
+    );
+}
+
+/* Power Transmission Towers */
+.tower {
+    position: absolute;
+    bottom: 45%;
+    width: 4px;
+    background: linear-gradient(180deg, #4a5568 0%, #2d3748 100%);
+}
+
+.tower::before,
+.tower::after {
+    content: '';
+    position: absolute;
+    background-color: #4a5568;
+}
+
+.tower-1 {
+    left: 15%;
+    height: 120px;
+    width: 3px;
+}
+
+.tower-1::before {
+    bottom: 100%;
+    left: -8px;
+    width: 20px;
+    height: 40px;
+    background: linear-gradient(135deg, transparent 40%, #4a5568 40%, #4a5568 60%, transparent 60%);
+}
+
+.tower-2 {
+    left: 35%;
+    height: 200px;
+    width: 4px;
+}
+
+.tower-2::before {
+    bottom: 100%;
+    left: -15px;
+    width: 34px;
+    height: 60px;
+    background: linear-gradient(135deg, transparent 40%, #4a5568 40%, #4a5568 60%, transparent 60%);
+}
+
+.tower-3 {
+    left: 60%;
+    height: 380px;
+    width: 8px;
+}
+
+.tower-3::before {
+    bottom: 100%;
+    left: -30px;
+    width: 70px;
+    height: 100px;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    background-color: #3d4a5c;
+}
+
+.tower-3::after {
+    bottom: 60%;
+    left: -25px;
+    width: 58px;
+    height: 8px;
+    background-color: #4a5568;
+}
+
+.tower-4 {
+    left: 80%;
+    height: 450px;
+    width: 10px;
+}
+
+.tower-4::before {
+    bottom: 100%;
+    left: -40px;
+    width: 90px;
+    height: 120px;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    background-color: #3d4a5c;
+}
+
+.tower-4::after {
+    bottom: 55%;
+    left: -35px;
+    width: 80px;
+    height: 10px;
+    background-color: #4a5568;
+}
+
+/* Power lines */
+.power-lines {
+    position: absolute;
+    top: 30%;
+    left: 0;
+    width: 100%;
+    height: 200px;
+}
+
+.power-lines::before {
+    content: '';
+    position: absolute;
+    top: 50px;
+    left: 15%;
+    width: 70%;
+    height: 2px;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        #5a6a7a 10%, 
+        #5a6a7a 90%, 
+        transparent 100%
+    );
+}
+
+.power-lines::after {
+    content: '';
+    position: absolute;
+    top: 80px;
+    left: 15%;
+    width: 70%;
+    height: 2px;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        #5a6a7a 10%, 
+        #5a6a7a 90%, 
+        transparent 100%
+    );
+}
+
+/* App Content Area */
+.app-content {
+    padding: 80px 100px;
+    background-color: #ffffff;
+    flex: 1;
+}
+
+/* App Grid */
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px 80px;
+}
+
+/* App Icon Container */
+.app-icon-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.app-icon {
+    width: 180px;
+    height: 180px;
+    border-radius: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.app-icon svg {
+    width: 110px;
+    height: 110px;
+}
+
+/* Icon Colors */
+.icon-teal {
+    background: linear-gradient(135deg, #3bb8c3 0%, #2aa1a8 100%);
+    box-shadow: 0 8px 24px rgba(42, 161, 168, 0.3);
+}
+
+.icon-blue {
+    background: linear-gradient(135deg, #4a90d9 0%, #1a5fb4 100%);
+    box-shadow: 0 8px 24px rgba(26, 95, 180, 0.3);
+}
+
+.icon-orange {
+    background: linear-gradient(135deg, #fb923c 0%, #f97316 100%);
+    box-shadow: 0 8px 24px rgba(249, 115, 22, 0.3);
+}
+
+.icon-green {
+    background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+    box-shadow: 0 8px 24px rgba(34, 197, 94, 0.3);
+}
+
+.icon-purple {
+    background: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+    box-shadow: 0 8px 24px rgba(139, 92, 246, 0.3);
+}
+
+.icon-red {
+    background: linear-gradient(135deg, #f87171 0%, #ef4444 100%);
+    box-shadow: 0 8px 24px rgba(239, 68, 68, 0.3);
+}
+
+.icon-cyan {
+    background: linear-gradient(135deg, #22d3ee 0%, #06b6d4 100%);
+    box-shadow: 0 8px 24px rgba(6, 182, 212, 0.3);
+}
+
+.icon-gray {
+    background: linear-gradient(135deg, #9ca3af 0%, #6b7280 100%);
+    box-shadow: 0 8px 24px rgba(107, 114, 128, 0.3);
+}
+
+.app-label {
+    margin-top: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 36px;
+    color: #333333;
+    font-weight: 500;
+}
+
+/* Home Indicator */
+.home-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 400px;
+    height: 10px;
+    background-color: #1a1a1a;
+    border-radius: 5px;
+}
+
+/* Print/Export styles */
+@media print {
+    body {
+        background: none;
+    }
+    
+    .phone-screen {
+        box-shadow: none;
+    }
+}
